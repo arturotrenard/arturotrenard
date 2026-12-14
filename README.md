@@ -17,6 +17,10 @@ Personal contributions to the Dapr ecosystem (acknowledged in [Dapr v1.19](https
 - **[dapr-sandbox/components-go-sdk](https://github.com/dapr-sandbox/components-go-sdk)** — Dapr v1.11 support and fixes
 - **[diagridio/dotnet-ai](https://github.com/diagridio/dotnet-ai)** — Dapr SDK 1.19 update, per-agent LLM timeouts, durable agent features
 
+### 🏅 Badges
+
+[![@arturotrenard's Holopin board](https://holopin.me/arturotrenard)](https://holopin.io/@arturotrenard)
+
 ### 📫 Connect
 
 [LinkedIn](https://www.linkedin.com/in/jesus-arturo-trenard-gonzalez-201469157)
